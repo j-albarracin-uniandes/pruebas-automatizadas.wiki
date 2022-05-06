@@ -9,6 +9,7 @@ Integrantes del Equipo Numero 17 Materia Pruebas automatizadas de software ciclo
 | FRANZ JOSEPH ROGELEZ CARVAJAL | f.rogelez@uniandes.edu.co  |
 | WILBER PALOMINO ACOSTA | w.palomino@uniandes.edu.co      |
 
+------------
 
 | Iteracion         | Descripcion                        |
 |------------------|-------------------------------|
