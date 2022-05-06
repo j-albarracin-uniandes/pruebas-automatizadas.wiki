@@ -10,3 +10,9 @@ Integrantes del Equipo Numero 17 Materia Pruebas automatizadas de software ciclo
 | WILBER PALOMINO ACOSTA | w.palomino@uniandes.edu.co      |
 
 
+| Iteracion         | Descripcion                        |
+|------------------|-------------------------------|
+| Semana 5 | Pruebas E2E con herramientas Cypress y Kraken |
+
+
+
