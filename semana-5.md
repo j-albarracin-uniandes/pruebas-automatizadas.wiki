@@ -18,12 +18,6 @@
 | Filtrar posts por featured   |              | 
 | Ordenar post por oldest      |              | 
 
-| Ordenar post por newest     |              | 
-| Crear post con video de YouTube  |              | 
-| Editar post con video de YouTube  |              | 
-| Filtrar posts por featured   |              | 
-| Ordenar post por oldest      |              | 
-
 --------------
 #### Parte N-2 Funcionalidad Pruebas E2E con Kraken
 | Funcionalidad           | Descripción                    | 
