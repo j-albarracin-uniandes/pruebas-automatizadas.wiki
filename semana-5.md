@@ -1,5 +1,4 @@
 ## Semana - 5 Iteracion utilizando herramienta de Cypress y Kraken
---------------
 #### Parte N-1 Funcionalidad Pruebas E2E con Cypress
 | Numero   | Funcionalidad   | Descripción  | 
 |----------|-----------------|--------------| 
