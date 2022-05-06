@@ -13,7 +13,7 @@ Integrantes del Equipo Numero 17 Materia Pruebas automatizadas de software ciclo
 
 | Iteracion         | Descripcion                        |
 |------------------|-------------------------------|
-| Semana 5 | Pruebas E2E con herramientas Cypress y Kraken |
+| [Semana 5](semana-5) | Pruebas E2E con herramientas Cypress y Kraken |
 
 
 
