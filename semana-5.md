@@ -21,7 +21,6 @@
 | 7        | [Crear post con video de YouTube](crear-post-con-video-de-YouTube)  |              | 
 | 8        | [Editar post con video de YouTube](editar-post-con-video-de-YouTube)|              | 
 
-* Editar post con video de YouTube
 --------------
 #### Parte N-2 Funcionalidad Pruebas E2E con Kraken
 | Funcionalidad           | Descripción                    | 
