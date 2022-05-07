@@ -2,11 +2,11 @@
 #### Parte N-1 Funcionalidad Pruebas E2E con Cypress
 | Numero   | Funcionalidad   | Descripción  | 
 |----------|-----------------|--------------| 
-| 1        | [Filtrar posts](filtrar-posts)   |              | 
-| 2        | [Ordenar posts](ordenar-posts)   |              | 
-| 3        | [Crear posts](crear-posts)       |              | 
-| 4        | [Editar posts](editar-posts)     |              | 
-| 5        | funcionalidad 5                  |              | 
+| 1        | Filtrar posts   |              | 
+| 2        | Ordenar posts   |              | 
+| 3        | Crear posts     |              | 
+| 4        | Editar posts    |              | 
+| 5        | funcionalidad 5 |              | 
 
 #### Parte N-1 Escenarios Pruebas E2E con Cypress
 | Numero| Escenario               | Instrucciones                         | Código                         | Ejecutado exitosamente               |    
