@@ -1,5 +1,17 @@
 ## Semana - 5 Iteracion utilizando herramienta de Cypress y Kraken
 
+#### Análisis pros y contras de __Cypress__
+
+###### Pros
+1. pro 1  
+2. pro 2
+3. pro 3
+
+###### Contras
+1. contra 1  
+2. contra 2
+3. contra 3
+--------------
 #### Parte N-1 Funcionalidad Pruebas E2E con __Cypress__
 | Numero   | Funcionalidad   | Descripción  | 
 |----------|-----------------|--------------| 
