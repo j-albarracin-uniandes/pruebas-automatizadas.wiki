@@ -19,7 +19,7 @@
 | 2        | Ordenar posts   |              | 
 | 3        | Crear posts     |              | 
 | 4        | Editar posts    |              | 
-| 5        | funcionalidad 5 |              | 
+| 5        | Eliminar vista posts |              | 
 
 #### Parte N-1 Escenarios Pruebas E2E con __Cypress__
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
@@ -32,8 +32,8 @@
 | 6  | Ordenar post por newest     | [Instrucciones](int-part1-esc6) | [Codigo](cod-part1-esc6) | [Comprobante](comp-part1-esc6) |   PageObject    |
 | 7  | Crear post con video de YouTube | [Instrucciones](int-part1-esc7) | [Codigo](cod-part1-esc7) | [Comprobante](comp-part1-esc7) | PageObject  |
 | 8  | Editar post con video de YouTube| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) | PageObject  |
-| 9  | Escenario 9                     | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) | PageObject  | 
-| 10 | Escenario 10                    | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) | PageObject |
+| 9  | Agregar tag a post              | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) | PageObject  | 
+| 10 | Guardar vista posts             | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) | PageObject |
 | 11 | Escenario 11                    | [Instrucciones](int-part1-esc11) | [Codigo](cod-part1-esc11) | [Comprobante](comp-part1-esc11) | PageObject |
 | 12 | Escenario 12                    | [Instrucciones](int-part1-esc12) | [Codigo](cod-part1-esc12) | [Comprobante](comp-part1-esc12) | PageObject |
 | 13 | Escenario 13                    | [Instrucciones](int-part1-esc13) | [Codigo](cod-part1-esc13) | [Comprobante](comp-part1-esc13) | PageObject |
