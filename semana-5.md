@@ -19,8 +19,8 @@
 | 6  | Ordenar post por newest     | [Instrucciones](int-part1-esc6) | [Codigo](cod-part1-esc6) | [Comprobante](comp-part1-esc6) |   
 | 7  | Crear post con video de YouTube | [Instrucciones](int-part1-esc7) | [Codigo](cod-part1-esc7) | [Comprobante](comp-part1-esc7) | 
 | 8  | Editar post con video de YouTube| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) | 
-| 9  | Escenario 9 | [Instrucciones](int-part1-esc7) | [Codigo](cod-part1-esc7) | [Comprobante](comp-part1-esc7) | 
-| 10 | Escenario 10| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) |
+| 9  | Escenario 9                     | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) | 
+| 10 | Escenario 10                    | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) |
 
 --------------
 #### Parte N-2 Funcionalidad Pruebas E2E con Kraken
@@ -35,11 +35,13 @@
 #### Parte N-2 Escenarios Pruebas E2E con Kraken
 | Numero| Escenario               | Instrucciones                         | Código                         | Ejecutado exitosamente               |    
 |-------|-------------------------|---------------------------------------|--------------------------------|--------------------------------------| 
-| 1 | Escenario 1   |    | [Codigo](cod-filPost-drafts)   | [Comprobante](comp-filPost-drafts)   |
-| 2 | Escenario 2   | [Instrucciones](int-filPost-scheduled)| [Codigo](cod-filPost-scheduled)| [Comprobante](comp-filPost-scheduled)| 
-| 3 | Filtrar posts por Published | [Instrucciones](int-filPost-Published)| [Codigo](cod-filPost-Published)| [Comprobante](comp-filPost-Published)|  
-| 4 | Filtrar posts por featured  | [Instrucciones](int-filPost-featured) | [Codigo](cod-filPost-featured) | [Comprobante](comp-filPost-featured) | 
-| 5 | Ordenar post por oldest     | [Instrucciones](int-ordPost-Oldest)   | [Codigo](cod-ordPost-Oldest)   | [Comprobante](comp-ordPost-Oldest)   |  
-| 6 | Ordenar post por newest     | [Instrucciones](int-ordPost-Newest)   | [Codigo](cod-ordPost-Newest)   | [Comprobante](comp-ordPost-Newest)   |   
-| 7 | Crear post con video de YouTube | [Instrucciones](int-crePostsVid)  | [Codigo](cod-crePostsVid)      | [Comprobante](comp-crePostsVid)      | 
-| 8 | Editar post con video de YouTube| [Instrucciones](int-editPostsVid) | [Codigo](cod-editPostsVid)     | [Comprobante](comp-editPostsVid)     |
+| 1  | Escenario 1                     | [Instrucciones](int-part2-esc1) | [Codigo](cod-part2-esc1) | [Comprobante](comp-part2-esc1) |
+| 2  | Escenario 2                     | [Instrucciones](int-part2-esc2) | [Codigo](cod-part2-esc2) | [Comprobante](comp-part2-esc2) | 
+| 3  | Escenario 3                     | [Instrucciones](int-part2-esc3) | [Codigo](cod-part2-esc3) | [Comprobante](comp-part2-esc3) |  
+| 4  | Escenario 4                     | [Instrucciones](int-part2-esc4) | [Codigo](cod-part2-esc4) | [Comprobante](comp-part2-esc4) | 
+| 5  | Escenario 5                     | [Instrucciones](int-part2-esc5) | [Codigo](cod-part2-esc5) | [Comprobante](comp-part2-esc5) |  
+| 6  | Escenario 6                     | [Instrucciones](int-part2-esc6) | [Codigo](cod-part2-esc6) | [Comprobante](comp-part2-esc6) |   
+| 7  | Escenario 7                     | [Instrucciones](int-part2-esc7) | [Codigo](cod-part2-esc7) | [Comprobante](comp-part2-esc7) | 
+| 8  | Escenario 8                     | [Instrucciones](int-part2-esc8) | [Codigo](cod-part2-esc8) | [Comprobante](comp-part2-esc8) | 
+| 9  | Escenario 9                     | [Instrucciones](int-part2-esc9) | [Codigo](cod-part2-esc9) | [Comprobante](comp-part2-esc9) | 
+| 10 | Escenario 10                    | [Instrucciones](int-part2-esc10) | [Codigo](cod-part2-esc10) | [Comprobante](comp-part2-esc10) |
