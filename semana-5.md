@@ -1,5 +1,6 @@
 ## Semana - 5 Iteracion utilizando herramienta de Cypress y Kraken
-#### Parte N-1 Funcionalidad Pruebas E2E con Cypress
+
+#### Parte N-1 Funcionalidad Pruebas E2E con **Cypress**
 | Numero   | Funcionalidad   | Descripción  | 
 |----------|-----------------|--------------| 
 | 1        | Filtrar posts   |              | 
@@ -8,7 +9,7 @@
 | 4        | Editar posts    |              | 
 | 5        | funcionalidad 5 |              | 
 
-#### Parte N-1 Escenarios Pruebas E2E con Cypress
+#### Parte N-1 Escenarios Pruebas E2E con **Cypress**
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
 | 1  | Filtrar posts por Drafts    | [Instrucciones](int-part1-esc1) | [Codigo](cod-part1-esc1) | [Comprobante](comp-part1-esc1) |   PageObject    |
@@ -33,7 +34,7 @@
 | 20 | Escenario 20                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](comp-part1-esc20) | PageObject |
 
 --------------
-#### Parte N-2 Funcionalidad Pruebas E2E con Kraken
+#### Parte N-2 Funcionalidad Pruebas E2E con **Kraken**
 | Funcionalidad           | Descripción                    | 
 |-------------------------|--------------------------------| 
 | funcionalidad 1  |              | 
@@ -42,7 +43,7 @@
 | funcionalidad 4  |              | 
 | funcionalidad 5  |              | 
 
-#### Parte N-2 Escenarios Pruebas E2E con Kraken
+#### Parte N-2 Escenarios Pruebas E2E con **Kraken**
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
 | 1  | Escenario 1                 | [Instrucciones](int-part2-esc1) | [Codigo](cod-part2-esc1) | [Comprobante](comp-part2-esc1) |  GivenWhenThen  |
