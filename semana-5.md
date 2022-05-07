@@ -11,16 +11,26 @@
 #### Parte N-1 Escenarios Pruebas E2E con Cypress
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
-| 1  | Filtrar posts por Drafts    | [Instrucciones](int-part1-esc1) | [Codigo](cod-part1-esc1) | [Comprobante](comp-part1-esc1) |                 |
-| 2  | Filtrar posts por Scheduled | [Instrucciones](int-part1-esc2) | [Codigo](cod-part1-esc2) | [Comprobante](comp-part1-esc2) |                 | 
-| 3  | Filtrar posts por Published | [Instrucciones](int-part1-esc3) | [Codigo](cod-part1-esc3) | [Comprobante](comp-part1-esc3) |                 |  
-| 4  | Filtrar posts por featured  | [Instrucciones](int-part1-esc4) | [Codigo](cod-part1-esc4) | [Comprobante](comp-part1-esc4) |                 | 
-| 5  | Ordenar post por oldest     | [Instrucciones](int-part1-esc5) | [Codigo](cod-part1-esc5) | [Comprobante](comp-part1-esc5) |                 |  
-| 6  | Ordenar post por newest     | [Instrucciones](int-part1-esc6) | [Codigo](cod-part1-esc6) | [Comprobante](comp-part1-esc6) |                 |   
-| 7  | Crear post con video de YouTube | [Instrucciones](int-part1-esc7) | [Codigo](cod-part1-esc7) | [Comprobante](comp-part1-esc7) |             |
-| 8  | Editar post con video de YouTube| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) |             | 
-| 9  | Escenario 9                     | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) |             | 
-| 10 | Escenario 10                    | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) |          |
+| 1  | Filtrar posts por Drafts    | [Instrucciones](int-part1-esc1) | [Codigo](cod-part1-esc1) | [Comprobante](comp-part1-esc1) |   PageObject    |
+| 2  | Filtrar posts por Scheduled | [Instrucciones](int-part1-esc2) | [Codigo](cod-part1-esc2) | [Comprobante](comp-part1-esc2) |   PageObject    |
+| 3  | Filtrar posts por Published | [Instrucciones](int-part1-esc3) | [Codigo](cod-part1-esc3) | [Comprobante](comp-part1-esc3) |   PageObject    |  
+| 4  | Filtrar posts por featured  | [Instrucciones](int-part1-esc4) | [Codigo](cod-part1-esc4) | [Comprobante](comp-part1-esc4) |   PageObject    |
+| 5  | Ordenar post por oldest     | [Instrucciones](int-part1-esc5) | [Codigo](cod-part1-esc5) | [Comprobante](comp-part1-esc5) |   PageObject    |
+| 6  | Ordenar post por newest     | [Instrucciones](int-part1-esc6) | [Codigo](cod-part1-esc6) | [Comprobante](comp-part1-esc6) |   PageObject    |
+| 7  | Crear post con video de YouTube | [Instrucciones](int-part1-esc7) | [Codigo](cod-part1-esc7) | [Comprobante](comp-part1-esc7) | PageObject  |
+| 8  | Editar post con video de YouTube| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) | PageObject  |
+| 9  | Escenario 9                     | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) | PageObject  | 
+| 10 | Escenario 10                    | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) | PageObject |
+| 11 | Escenario 11                    | [Instrucciones](int-part1-esc11) | [Codigo](cod-part1-esc11) | [Comprobante](comp-part1-esc11) | PageObject |
+| 12 | Escenario 12                    | [Instrucciones](int-part1-esc12) | [Codigo](cod-part1-esc12) | [Comprobante](comp-part1-esc12) | PageObject |
+| 13 | Escenario 13                    | [Instrucciones](int-part1-esc13) | [Codigo](cod-part1-esc13) | [Comprobante](comp-part1-esc13) | PageObject |
+| 14 | Escenario 14                    | [Instrucciones](int-part1-esc14) | [Codigo](cod-part1-esc14) | [Comprobante](comp-part1-esc14) | PageObject |
+| 15 | Escenario 15                    | [Instrucciones](int-part1-esc15) | [Codigo](cod-part1-esc15) | [Comprobante](comp-part1-esc15) | PageObject |
+| 16 | Escenario 16                    | [Instrucciones](int-part1-esc16) | [Codigo](cod-part1-esc16) | [Comprobante](comp-part1-esc16) | PageObject |
+| 17 | Escenario 17                    | [Instrucciones](int-part1-esc17) | [Codigo](cod-part1-esc17) | [Comprobante](comp-part1-esc17) | PageObject |
+| 18 | Escenario 18                    | [Instrucciones](int-part1-esc18) | [Codigo](cod-part1-esc18) | [Comprobante](comp-part1-esc18) | PageObject |
+| 19 | Escenario 19                    | [Instrucciones](int-part1-esc19) | [Codigo](cod-part1-esc19) | [Comprobante](comp-part1-esc19) | PageObject |
+| 20 | Escenario 20                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](comp-part1-esc20) | PageObject |
 
 --------------
 #### Parte N-2 Funcionalidad Pruebas E2E con Kraken
