@@ -1,6 +1,6 @@
 ## Semana - 5 Iteracion utilizando herramienta de Cypress y Kraken
 
-#### Parte N-1 Funcionalidad Pruebas E2E con **Cypress**
+#### Parte N-1 Funcionalidad Pruebas E2E con __Cypress__
 | Numero   | Funcionalidad   | Descripción  | 
 |----------|-----------------|--------------| 
 | 1        | Filtrar posts   |              | 
@@ -9,7 +9,7 @@
 | 4        | Editar posts    |              | 
 | 5        | funcionalidad 5 |              | 
 
-#### Parte N-1 Escenarios Pruebas E2E con **Cypress**
+#### Parte N-1 Escenarios Pruebas E2E con __Cypress__
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
 | 1  | Filtrar posts por Drafts    | [Instrucciones](int-part1-esc1) | [Codigo](cod-part1-esc1) | [Comprobante](comp-part1-esc1) |   PageObject    |
