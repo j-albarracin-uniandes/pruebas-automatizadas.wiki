@@ -34,7 +34,7 @@
 | 8  | Editar post con video de YouTube| [Instrucciones](int-part1-esc8) | [Codigo](cod-part1-esc8) | [Comprobante](comp-part1-esc8) | PageObject  |
 | 9  | Agregar tag a post              | [Instrucciones](int-part1-esc9) | [Codigo](cod-part1-esc9) | [Comprobante](comp-part1-esc9) | PageObject  | 
 | 10 | Guardar vista posts             | [Instrucciones](int-part1-esc10) | [Codigo](cod-part1-esc10) | [Comprobante](comp-part1-esc10) | PageObject |
-| 11 | Escenario 11                    | [Instrucciones](int-part1-esc11) | [Codigo](cod-part1-esc11) | [Comprobante](comp-part1-esc11) | PageObject |
+| 11 | Eliminar vista posts                    | [Instrucciones](int-part1-esc11) | [Codigo](cod-part1-esc11) | [Comprobante](comp-part1-esc11) | PageObject |
 | 12 | Escenario 12                    | [Instrucciones](int-part1-esc12) | [Codigo](cod-part1-esc12) | [Comprobante](comp-part1-esc12) | PageObject |
 | 13 | Escenario 13                    | [Instrucciones](int-part1-esc13) | [Codigo](cod-part1-esc13) | [Comprobante](comp-part1-esc13) | PageObject |
 | 14 | Escenario 14                    | [Instrucciones](int-part1-esc14) | [Codigo](cod-part1-esc14) | [Comprobante](comp-part1-esc14) | PageObject |
