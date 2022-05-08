@@ -11,7 +11,7 @@
 ###### Contras
 1. Las pruebas solo se pueden escribir en JavaScript 
 2. Solamente se puede probar una pestaña al mismo tiempo
-3. Solo se puede hacer pruebas en un superdominio como Google o Facebook
+3. Solo se puede hacer pruebas en un superdominio como Google o Facebook en la misma prueba
 
 #### Parte N-1 Funcionalidad Pruebas E2E con __Cypress__
 | Numero   | Funcionalidad   | Descripción  | 
