@@ -3,14 +3,15 @@
 ### Parte N-1 Cypres
 #### Análisis pros y contras de __Cypress__
 ###### Pros
-1. pro 1  
-2. pro 2
-3. pro 3
+1. Se puede utilizar en un navegador real  
+2. Permite hacer control sobre solicitudes de red
+3. Distingue entre etiquetas visibles y ocultas
+4. Es muy intuitivo
 
 ###### Contras
-1. contra 1  
-2. contra 2
-3. contra 3
+1. Las pruebas solo se pueden escribir en JavaScript 
+2. Solamente se puede probar una pestaña al mismo tiempo
+3. Solo se puede hacer pruebas en un superdominio como Google o Facebook
 
 #### Parte N-1 Funcionalidad Pruebas E2E con __Cypress__
 | Numero   | Funcionalidad   | Descripción  | 
