@@ -42,9 +42,9 @@
 | 15 | Agregar un tag a una pagina previamente creada | [Instrucciones](int-part1-esc15) | [Codigo](cod-part1-esc15) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario15.mp4) | PageObject |
 | 16 | Crear una pagina dejarla en draft listar con filtro de drafttt, editarla, publicarla y listar con filtro de publicadas | [Instrucciones](int-part1-esc16) | [Codigo](cod-part1-esc16) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario16.mp4) | PageObject |
 | 17 | Crar pagina nueva, crear tag nuevo,  publicarla y listar filtrando por publicadas | [Instrucciones](int-part1-esc17) | [Codigo](cod-part1-esc17) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario17.mp4) | PageObject |
-| 18 | Escenario 18                    | [Instrucciones](int-part1-esc18) | [Codigo](cod-part1-esc18) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario18.mp4) | PageObject |
-| 19 | Escenario 19                    | [Instrucciones](int-part1-esc19) | [Codigo](cod-part1-esc19) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario19.mp4) | PageObject |
-| 20 | Escenario 20                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario20.mp4) | PageObject |
+| 18 | Filtrar por publucados, buscar registro, eliminar, listar paginas filtrando por publicadas| [Instrucciones](int-part1-esc18) | [Codigo](cod-part1-esc18) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario18.mp4) | PageObject |
+| 19 | Filtrar por publicadas, filtrar por tag creado previamente, selecionar,eliminar y filtrar por tag para comprobar | [Instrucciones](int-part1-esc19) | [Codigo](cod-part1-esc19) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario19.mp4) | PageObject |
+| 20 | Filtrar por publicadas, buscar por tag diferente, eliminar, validar eliminacion                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario20.mp4) | PageObject |
 
 --------------
 
