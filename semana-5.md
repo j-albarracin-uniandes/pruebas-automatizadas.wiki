@@ -62,7 +62,7 @@
 #### Parte N-2 Escenarios Pruebas E2E con **Kraken**
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
-| 1  |Listar post filtros "Drafts", "Sheduled","Published"| [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc1) | [Comprobante](comp-part2-esc1) |  GivenWhenThen  |
+| 1  |Listar post filtros "Drafts", "Sheduled","Published"| [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/features/POST_LIST.feature) | [Comprobante](comp-part2-esc1) |  GivenWhenThen  |
 | 2  |Listar post filtros "Featured posts"| [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc2) | [Comprobante](comp-part2-esc2) |  GivenWhenThen  | 
 | 3  |Listar post sorting "oldest"| [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc3) | [Comprobante](comp-part2-esc3) |  GivenWhenThen  |  
 | 4  |Crear post con imágenes| [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc4) | [Comprobante](comp-part2-esc4) |  GivenWhenThen  | 
