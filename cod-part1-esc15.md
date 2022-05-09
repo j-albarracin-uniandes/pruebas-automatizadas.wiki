@@ -19,7 +19,7 @@ context("Actions", () => {
       cy.wait(1000)
     })
 
-   it('PRUEBA #4 - Agregar un tag a una pagina previamente creada y publicada, para hacer filtrado por este', () => {
+   it('PRUEBA #15 - Agregar un tag a una pagina previamente creada y publicada, para hacer filtrado por este', () => {
         cy.get('.gh-nav-top').contains('Pages').click()
         cy.wait(1000)
         cy.url().should('eq', 'http://localhost:2368/ghost/#/pages')
