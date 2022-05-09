@@ -51,13 +51,19 @@
 ### Parte N-2 Kraken
 #### Parte N-2 Funcionalidad Pruebas E2E con **Kraken**
 
-| Funcionalidad           | Descripción                    | 
-|-------------------------|--------------------------------| 
-| funcionalidad 1  |              | 
-| funcionalidad 2  |              | 
-| funcionalidad 3  |              | 
-| funcionalidad 4  |              | 
-| funcionalidad 5  |              | 
+#### Análisis pros y contras de __Cypress__
+###### Pros
+1. Lenguaje natural para escribir las pruebas lo que lo hace fácil de entender  
+2. Una sesión por escenario y permite inicializar varios es escenarios casi al mismo tiempo
+3. La codificación es sencilla y se puede parametrizar los atributos
+4. Se pueden ejecutar instancias y dejar intervalos de tiempo de espera mientras la página carga
+
+###### Contras
+1. Si hay escenarios paralelos y si uno de estos requiere enviar el mouse quieto por que si se mueve el menú desaparece se tiene que separar el escenario 
+2. Aunque sea lenguaje natural de igual manera hay que crear las funciones de acceso al dom del html
+3. La documentación del web driver en internet es muy poca, aparecen más resultados de selenium y en la página de cucumber aparece código en Java
+4. El manejo de variables y demás para manipularlas dependiendo del escenario es mucho más complejo que en un lenguaje como Java
+
 
 #### Parte N-2 Escenarios Pruebas E2E con **Kraken**
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
