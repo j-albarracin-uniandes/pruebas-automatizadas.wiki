@@ -20,7 +20,12 @@
 | 2        | Ordenar posts   |              | 
 | 3        | Crear posts     |              | 
 | 4        | Editar posts    |              | 
-| 5        | Eliminar vista posts |              | 
+| 5        | Eliminar vista pagina|              | 
+| 6        | Filtrar paginas|              | 
+| 7        | Ordenar paginas|              | 
+| 8        | Crear pagina|              | 
+| 9        | Editar pagina|              | 
+| 10        | Eliminar vista pagina|              | 
 
 #### Parte N-1 Escenarios Pruebas E2E con __Cypress__
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
