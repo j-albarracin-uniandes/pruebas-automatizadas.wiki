@@ -19,7 +19,7 @@ context("Actions", () => {
       cy.wait(1000)
     })
 
-    it('PRUEBA #1 - Crear pagina nueva y publicarla', () => {
+    it('PRUEBA #12 - Crear pagina nueva y publicarla', () => {
         cy.get('.gh-nav-top').contains('Pages').click()
         cy.wait(1000)
         cy.url().should('eq', 'http://localhost:2368/ghost/#/pages')
