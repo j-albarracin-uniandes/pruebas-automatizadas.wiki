@@ -62,23 +62,23 @@
 #### Parte N-2 Escenarios Pruebas E2E con **Kraken**
 | Numero| Escenario                | Instrucciones                   | Código                       | Ejecutado exitosamente      | Patron         |    
 |-------|--------------------------|---------------------------------|------------------------------|-----------------------------|----------------| 
-| 1  | Escenario 1                 | [Instrucciones](int-part2-esc1) | [Codigo](cod-part2-esc1) | [Comprobante](comp-part2-esc1) |  GivenWhenThen  |
-| 2  | Escenario 2                 | [Instrucciones](int-part2-esc2) | [Codigo](cod-part2-esc2) | [Comprobante](comp-part2-esc2) |  GivenWhenThen  | 
-| 3  | Escenario 3                 | [Instrucciones](int-part2-esc3) | [Codigo](cod-part2-esc3) | [Comprobante](comp-part2-esc3) |  GivenWhenThen  |  
-| 4  | Escenario 4                 | [Instrucciones](int-part2-esc4) | [Codigo](cod-part2-esc4) | [Comprobante](comp-part2-esc4) |  GivenWhenThen  | 
-| 5  | Escenario 5                 | [Instrucciones](int-part2-esc5) | [Codigo](cod-part2-esc5) | [Comprobante](comp-part2-esc5) |  GivenWhenThen  |  
-| 6  | Escenario 6                 | [Instrucciones](int-part2-esc6) | [Codigo](cod-part2-esc6) | [Comprobante](comp-part2-esc6) |  GivenWhenThen  |   
-| 7  | Escenario 7                 | [Instrucciones](int-part2-esc7) | [Codigo](cod-part2-esc7) | [Comprobante](comp-part2-esc7) |  GivenWhenThen  | 
-| 8  | Escenario 8                 | [Instrucciones](int-part2-esc8) | [Codigo](cod-part2-esc8) | [Comprobante](comp-part2-esc8) |  GivenWhenThen  | 
-| 9  | Escenario 9                 | [Instrucciones](int-part2-esc9) | [Codigo](cod-part2-esc9) | [Comprobante](comp-part2-esc9) |  GivenWhenThen  | 
-| 10 | Escenario 10                | [Instrucciones](int-part2-esc10) | [Codigo](cod-part2-esc10) | [Comprobante](comp-part2-esc10) | GivenWhenThen |
-| 11 | Escenario 10                | [Instrucciones](int-part2-esc11) | [Codigo](cod-part2-esc11) | [Comprobante](comp-part2-esc11) | GivenWhenThen |
-| 12 | Escenario 10                | [Instrucciones](int-part2-esc12) | [Codigo](cod-part2-esc12) | [Comprobante](comp-part2-esc12) | GivenWhenThen |
-| 13 | Escenario 10                | [Instrucciones](int-part2-esc13) | [Codigo](cod-part2-esc13) | [Comprobante](comp-part2-esc13) | GivenWhenThen |
-| 14 | Escenario 10                | [Instrucciones](int-part2-esc14) | [Codigo](cod-part2-esc14) | [Comprobante](comp-part2-esc14) | GivenWhenThen |
-| 15 | Escenario 10                | [Instrucciones](int-part2-esc15) | [Codigo](cod-part2-esc15) | [Comprobante](comp-part2-esc15) | GivenWhenThen |
-| 16 | Escenario 10                | [Instrucciones](int-part2-esc16) | [Codigo](cod-part2-esc16) | [Comprobante](comp-part2-esc16) | GivenWhenThen |
-| 17 | Escenario 10                | [Instrucciones](int-part2-esc17) | [Codigo](cod-part2-esc17) | [Comprobante](comp-part2-esc17) | GivenWhenThen |
-| 18 | Escenario 10                | [Instrucciones](int-part2-esc18) | [Codigo](cod-part2-esc18) | [Comprobante](comp-part2-esc18) | GivenWhenThen |
-| 19 | Escenario 10                | [Instrucciones](int-part2-esc19) | [Codigo](cod-part2-esc19) | [Comprobante](comp-part2-esc19) | GivenWhenThen |
-| 20 | Escenario 10                | [Instrucciones](int-part2-esc20) | [Codigo](cod-part2-esc20) | [Comprobante](comp-part2-esc20) | GivenWhenThen |
+| 1  | Escenario 1                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc1) | [Comprobante](comp-part2-esc1) |  GivenWhenThen  |
+| 2  | Escenario 2                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc2) | [Comprobante](comp-part2-esc2) |  GivenWhenThen  | 
+| 3  | Escenario 3                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc3) | [Comprobante](comp-part2-esc3) |  GivenWhenThen  |  
+| 4  | Escenario 4                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc4) | [Comprobante](comp-part2-esc4) |  GivenWhenThen  | 
+| 5  | Escenario 5                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc5) | [Comprobante](comp-part2-esc5) |  GivenWhenThen  |  
+| 6  | Escenario 6                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc6) | [Comprobante](comp-part2-esc6) |  GivenWhenThen  |   
+| 7  | Escenario 7                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc7) | [Comprobante](comp-part2-esc7) |  GivenWhenThen  | 
+| 8  | Escenario 8                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc8) | [Comprobante](comp-part2-esc8) |  GivenWhenThen  | 
+| 9  | Escenario 9                 | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc9) | [Comprobante](comp-part2-esc9) |  GivenWhenThen  | 
+| 10 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc10) | [Comprobante](comp-part2-esc10) | GivenWhenThen |
+| 11 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc11) | [Comprobante](comp-part2-esc11) | GivenWhenThen |
+| 12 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc12) | [Comprobante](comp-part2-esc12) | GivenWhenThen |
+| 13 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc13) | [Comprobante](comp-part2-esc13) | GivenWhenThen |
+| 14 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc14) | [Comprobante](comp-part2-esc14) | GivenWhenThen |
+| 15 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc15) | [Comprobante](comp-part2-esc15) | GivenWhenThen |
+| 16 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc16) | [Comprobante](comp-part2-esc16) | GivenWhenThen |
+| 17 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc17) | [Comprobante](comp-part2-esc17) | GivenWhenThen |
+| 18 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc18) | [Comprobante](comp-part2-esc18) | GivenWhenThen |
+| 19 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc19) | [Comprobante](comp-part2-esc19) | GivenWhenThen |
+| 20 | Escenario 10                | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas-kraken/README.td) | [Codigo](cod-part2-esc20) | [Comprobante](comp-part2-esc20) | GivenWhenThen |
