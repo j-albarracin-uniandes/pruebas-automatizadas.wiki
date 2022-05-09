@@ -36,15 +36,15 @@
 | 9  | Agregar tag a post              | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/tree/master/pruebas/cypress) | [Codigo](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/test.spec.js) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/test.spec.js.mp4) | PageObject  | 
 | 10 | Guardar vista posts             | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/tree/master/pruebas/cypress) | [Codigo](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/test.spec.js) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/test.spec.js.mp4) | PageObject |
 | 11 | Eliminar vista posts                    | [Instrucciones](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/tree/master/pruebas/cypress) | [Codigo](cod-part1-esc11) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/test.spec.js.mp4) | PageObject |
-| 12 | Escenario 12                    | [Instrucciones](int-part1-esc12) | [Codigo](cod-part1-esc12) | [Comprobante](comp-part1-esc12) | PageObject |
-| 13 | Escenario 13                    | [Instrucciones](int-part1-esc13) | [Codigo](cod-part1-esc13) | [Comprobante](comp-part1-esc13) | PageObject |
-| 14 | Escenario 14                    | [Instrucciones](int-part1-esc14) | [Codigo](cod-part1-esc14) | [Comprobante](comp-part1-esc14) | PageObject |
-| 15 | Escenario 15                    | [Instrucciones](int-part1-esc15) | [Codigo](cod-part1-esc15) | [Comprobante](comp-part1-esc15) | PageObject |
-| 16 | Escenario 16                    | [Instrucciones](int-part1-esc16) | [Codigo](cod-part1-esc16) | [Comprobante](comp-part1-esc16) | PageObject |
-| 17 | Escenario 17                    | [Instrucciones](int-part1-esc17) | [Codigo](cod-part1-esc17) | [Comprobante](comp-part1-esc17) | PageObject |
-| 18 | Escenario 18                    | [Instrucciones](int-part1-esc18) | [Codigo](cod-part1-esc18) | [Comprobante](comp-part1-esc18) | PageObject |
-| 19 | Escenario 19                    | [Instrucciones](int-part1-esc19) | [Codigo](cod-part1-esc19) | [Comprobante](comp-part1-esc19) | PageObject |
-| 20 | Escenario 20                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](comp-part1-esc20) | PageObject |
+| 12 | Crear  pagina y publicarla | [Instrucciones](int-part1-esc12) | [Codigo](cod-part1-esc12) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario12.mp4) | PageObject |
+| 13 | Listar paginas publicadas ordenar por mas reciente  | [Instrucciones](int-part1-esc13) | [Codigo](cod-part1-esc13) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario13.mp4) | PageObject |
+| 14 | Editar pagina previamentte creada y publicarla nuevamente | [Instrucciones](int-part1-esc14) | [Codigo](cod-part1-esc14) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario14.mp4) | PageObject |
+| 15 | Agregar un tag a una pagina previamente creada | [Instrucciones](int-part1-esc15) | [Codigo](cod-part1-esc15) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario15.mp4) | PageObject |
+| 16 | Crear una pagina dejarla en draft listar con filtro de drafttt, editarla, publicarla y listar con filtro de publicadas | [Instrucciones](int-part1-esc16) | [Codigo](cod-part1-esc16) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario16.mp4) | PageObject |
+| 17 | Crar pagina nueva, crear tag nuevo,  publicarla y listar filtrando por publicadas | [Instrucciones](int-part1-esc17) | [Codigo](cod-part1-esc17) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario17.mp4) | PageObject |
+| 18 | Escenario 18                    | [Instrucciones](int-part1-esc18) | [Codigo](cod-part1-esc18) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario18.mp4) | PageObject |
+| 19 | Escenario 19                    | [Instrucciones](int-part1-esc19) | [Codigo](cod-part1-esc19) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario19.mp4) | PageObject |
+| 20 | Escenario 20                    | [Instrucciones](int-part1-esc20) | [Codigo](cod-part1-esc20) | [Comprobante](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/pruebas/cypress/escenario20.mp4) | PageObject |
 
 --------------
 
