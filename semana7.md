@@ -9,5 +9,6 @@
 #### Estrategia escenario aleatorio
 * xxxxxx
 
+### [Código de los escenarios de prueba](https://github.com/j-albarracin-uniandes/pruebas-automatizadas)
 
 ### [Issues reportados](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/issues)
