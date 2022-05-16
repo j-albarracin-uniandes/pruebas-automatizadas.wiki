@@ -4,9 +4,7 @@
 
 #### Estrategia pool de datos a-priori
 * xxxxxx
-#### Estrategia pool de datos a-priori
+#### Estrategia pool de datos (pseudo) aleatorio dinámico
 * xxxxxx
-#### Estrategia pool de datos a-priori
-* xxxxxx
-#### Estrategia pool de datos a-priori
+#### Estrategia escenario aleatorio
 * xxxxxx
