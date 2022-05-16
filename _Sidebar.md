@@ -7,4 +7,4 @@
 ------------
 #### Iteraciones
 * [Semana 5](semana-5)
-* [Semana 7](semana-7)
+* [Semana 7](semana7)
