@@ -8,3 +8,6 @@
 * xxxxxx
 #### Estrategia escenario aleatorio
 * xxxxxx
+
+
+### ]Issues reportados] (https://github.com/j-albarracin-uniandes/pruebas-automatizadas/issues)
