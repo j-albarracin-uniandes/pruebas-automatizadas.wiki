@@ -1,7 +1,8 @@
 ## Semana - 7 Iteracion utilizando herramienta de Cypress y Kraken
 
-### Parte N-1 Cypres
-#### Análisis pros y contras de __Cypress__
+### Descripción de las estrategias usadas
+
+#### Estrategia 
 ###### Pros
 1. Se puede utilizar en un navegador real  
 2. Permite hacer control sobre solicitudes de red
@@ -12,20 +13,6 @@
 1. Las pruebas solo se pueden escribir en JavaScript 
 2. Solamente se puede probar una pestaña al mismo tiempo
 3. Solo se puede hacer pruebas en un superdominio como Google o Facebook en la misma prueba
-
-#### Parte N-1 Funcionalidad Pruebas E2E con __Cypress__
-| Numero   | Funcionalidad   | Descripción  | 
-|----------|-----------------|--------------| 
-| 1        | Filtrar posts   |              | 
-| 2        | Ordenar posts   |              | 
-| 3        | Crear posts     |              | 
-| 4        | Editar posts    |              | 
-| 5        | Eliminar vista pagina|              | 
-| 6        | Filtrar paginas|              | 
-| 7        | Ordenar paginas|              | 
-| 8        | Crear pagina|              | 
-| 9        | Editar pagina|              | 
-| 10        | Eliminar vista pagina|              | 
 
 
 --------------
