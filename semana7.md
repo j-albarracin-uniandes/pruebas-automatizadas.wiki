@@ -10,4 +10,4 @@
 * xxxxxx
 
 
-### [Issues reportados] (https://github.com/j-albarracin-uniandes/pruebas-automatizadas/issues)
+### [Issues reportados](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/issues)
