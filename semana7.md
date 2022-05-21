@@ -3,12 +3,12 @@
 ### Descripción de las estrategias usadas y cómo se integran en los escenarios de pruebas
 
 #### Estrategia pool de datos a-priori
-* xxxxxx
+* Para las pruebas del modulo de [pages](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/semana7/pruebas-cypress/cypress/integration/ghost/pages.spec.js) se utilizaron datos a priori para validar los escenarios exitosos. Para esto se dejaron escritos dichos datos en la ejecución de cada prueba a priori. En el titulo de cada prueba hecha en [pages](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/semana7/pruebas-cypress/cypress/integration/ghost/pages.spec.js) se menciona si la prueba contiene datos a priori. 
 #### Estrategia pool de datos (pseudo) aleatorio dinámico
-* xxxxxx
+* Para la generación de pruebas aleatorias dinámicas, en [pages](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/semana7/pruebas-cypress/cypress/integration/ghost/pages.spec.js) se utiliza faker para la construcción de dos tipos de escenarios. El primer escenario es hacer pruebas con datos dinamicos dentro de las fronteras del campo a evaluar, por ejemplo si el campo a evaluar es un input tipo texto cuya frontera superior es de 300 caracteres, se generan datos con faker en este rango de caracteres. El segundo escenario es similar al anterior con la diferencia de que se generan datos aleatorios fuera de la frontera, por ejemplo si el elemento a evaluar es un input tipo fecha cuya frontera inferior es la fecha actual, se generan datos aleatorios con fechas inferiores a la actual. En el titulo de cada prueba hecha en [pages](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/semana7/pruebas-cypress/cypress/integration/ghost/pages.spec.js) se menciona si la prueba contiene datos a Pseudo aleatorio dinámico y ademas si la prueba genera datos dentro o fuera de las fronteras.
 #### Estrategia escenario aleatorio
-* xxxxxx
+* Para la generación de pruebas aleatorias se utiliza faker en todos los campos campos, ingresando datos totalmente aleatorios según el tipo de campo sin limitar ninguna de las fronteras. En el titulo de cada prueba hecha en [pages](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/blob/master/semana7/pruebas-cypress/cypress/integration/ghost/pages.spec.js) se menciona si la prueba contiene datos aleatorio. 
 
-### [Código de los escenarios de prueba](https://github.com/j-albarracin-uniandes/pruebas-automatizadas)
+### [Código de los escenarios de prueba](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/tree/master/semana7)
 
 ### [Issues reportados](https://github.com/j-albarracin-uniandes/pruebas-automatizadas/issues)
